@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Markdown Showcase</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: #111827;
+      font-family:
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+      font-size: 16px;
+      line-height: 1.72;
+    }
+
+    h1, h2, h3 {
+      color: #111827;
+      letter-spacing: -0.025em;
+      line-height: 1.25;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin: 0 0 28px;
+      font-weight: 700;
+    }
+
+    h2 {
+      font-size: 24px;
+      margin: 52px 0 18px;
+      font-weight: 650;
+    }
+
+    h3 {
+      font-size: 18px;
+      margin: 36px 0 12px;
+      font-weight: 650;
+    }
+
+    p,
+    li,
+    blockquote {
+      font-size: 17px;
+    }
+
+    p {
+      margin: 0 0 16px;
+    }
+
+    ul, ol {
+      margin: 0 0 20px;
+      padding-left: 24px;
+    }
+
+    li {
+      margin: 6px 0;
+      padding-left: 2px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: #9ca3af;
+      text-underline-offset: 4px;
+      text-decoration-skip-ink: auto;
+      transition: text-decoration-color 120ms ease;
+    }
+
+    a:hover {
+      text-decoration-color: #6b7280;
+    }
+
+    code {
+      font-family:
+        ui-monospace,
+        SFMono-Regular,
+        Menlo,
+        Monaco,
+        Consolas,
+        monospace;
+      font-size: 0.92em;
+      background: #f3f4f6;
+      border-radius: 5px;
+      padding: 0.15em 0.35em;
+    }
+
+    pre {
+      background: #f7f7f8;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 16px;
+      overflow-x: auto;
+      margin: 24px 0;
+      line-height: 1.55;
+    }
+
+    pre code {
+      background: transparent;
+      padding: 0;
+      border-radius: 0;
+      font-size: 14px;
+    }
+
+    blockquote {
+      margin: 24px 0;
+      padding-left: 16px;
+      border-left: 3px solid #e5e7eb;
+      color: #4b5563;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #e5e7eb;
+      margin: 40px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      overflow: hidden;
+      margin: 24px 0;
+      font-size: 15px;
+    }
+
+    th, td {
+      border-right: 1px solid #e5e7eb;
+      border-bottom: 1px solid #e5e7eb;
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    th {
+      font-weight: 600;
+      background: transparent;
+    }
+
+    th:last-child,
+    td:last-child {
+      border-right: none;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin: 20px 0;
+    }
+
+    .callout {
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 16px;
+      margin: 24px 0;
+    }
+
+    kbd {
+      background: #f3f4f6;
+      border: 1px solid #d1d5db;
+      border-bottom-width: 2px;
+      border-radius: 6px;
+      padding: 2px 6px;
+      font-size: 0.9em;
+      font-family: inherit;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+
+    <h1>Markdown Showcase</h1>
+
+    <p>This page demonstrates a wide variety of common markdown-rendered elements using your current styling direction.</p>
+
+    <hr>
+
+    <h2>Paragraphs</h2>
+
+    <p>This is a normal paragraph. The goal of this styling is to feel calm, readable, modern, and softly structured without looking overly corporate or documentation-heavy.</p>
+
+    <p>Here is another paragraph with an <a href="#">example inline link</a>, some <strong>bold text</strong>, some <em>italic text</em>, and some <code>inline code</code>.</p>
+
+    <h2>Headings</h2>
+
+    <h1>Heading One</h1>
+
+    <h2>Heading Two</h2>
+
+    <h3>Heading Three</h3>
+
+    <h2>Lists</h2>
+
+    <h3>Unordered List</h3>
+
+    <ul>
+      <li>Modern typography</li>
+      <li>Muted underline styling</li>
+      <li>Rounded tables and code blocks</li>
+      <li>Whitespace-focused layout</li>
+    </ul>
+
+    <h3>Ordered List</h3>
+
+    <ol>
+      <li>Write markdown</li>
+      <li>Render markdown</li>
+      <li>Apply typography styling</li>
+      <li>Refine spacing and contrast</li>
+    </ol>
+
+    <h2>Blockquote</h2>
+
+    <blockquote>
+      Good typography is often invisible. The reader simply feels comfortable and trusts the interface.
+    </blockquote>
+
+    <h2>Code</h2>
+
+    <p>Inline code example: <code>npm run dev</code></p>
+
+    <pre><code>function greet(name) {
+  return `Hello, ${name}`;
+}
+
+console.log(greet("Nathan"));</code></pre>
+
+    <h2>Tables</h2>
+
+    <table>
+      <tr>
+        <th>Element</th>
+        <th>Purpose</th>
+        <th>Feeling</th>
+      </tr>
+      <tr>
+        <td>Muted links</td>
+        <td>Reduce visual noise</td>
+        <td>Modern</td>
+      </tr>
+      <tr>
+        <td>Rounded tables</td>
+        <td>Soften structure</td>
+        <td>Friendly</td>
+      </tr>
+      <tr>
+        <td>Whitespace</td>
+        <td>Improve readability</td>
+        <td>Calm</td>
+      </tr>
+    </table>
+
+    <h2>Horizontal Rule</h2>
+
+    <p>Content above the divider.</p>
+
+    <hr>
+
+    <p>Content below the divider.</p>
+
+    <h2>Image Example</h2>
+
+    <img src="https://picsum.photos/1200/600" alt="Example image">
+
+    <h2>Callout Box</h2>
+
+    <div class="callout">
+      <strong>Tip:</strong> Modern interfaces often feel premium because they reduce visual noise instead of adding decoration.
+    </div>
+
+    <h2>Keyboard Keys</h2>
+
+    <p>Press <kbd>⌘</kbd> + <kbd>K</kbd> to open search.</p>
+
+    <h2>Nested Lists</h2>
+
+    <ul>
+      <li>Main topic
+        <ul>
+          <li>Nested item</li>
+          <li>Another nested item</li>
+        </ul>
+      </li>
+      <li>Second topic</li>
+    </ul>
+
+    <h2>Mixed Formatting</h2>
+
+    <p>You can combine <strong>bold text</strong>, <em>italic text</em>, <code>inline code</code>, and <a href="#">links</a> naturally within paragraphs.</p>
+
+    <h2>Long-form Reading Example</h2>
+
+    <p>The overall design language here is based on modern AI products and minimalist SaaS typography. The layout intentionally uses restrained contrast, rounded corners, moderate spacing, and narrow content width to reduce cognitive fatigue during long reading sessions.</p>
+
+    <p>Most modern interfaces are not relying on flashy visuals anymore. Instead, they focus heavily on typography, rhythm, whitespace, and interaction subtlety. Small decisions like underline offset, border softness, and line-height create a surprisingly large emotional difference.</p>
+
+  </main>
+</body>
+</html>
